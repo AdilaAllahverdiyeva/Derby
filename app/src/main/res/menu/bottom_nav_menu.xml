@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/gamesFragment"
+        android:icon="@drawable/ic_game"
+        android:title="@string/bottom_games"/>
+
+    <item
+        android:id="@+id/myTeamFragment"
+        android:icon="@drawable/ic_team"
+        android:title="@string/bottom_team"/>
+
+    <item
+        android:id="@+id/messagesFragment"
+        android:icon="@drawable/ic_message"
+        android:title="@string/bottom_messages"/>
+
+    <item
+        android:id="@+id/notificationFragment"
+        android:icon="@drawable/ic_notification"
+        android:title="@string/bottom_notifications"/>
+
+    <item
+        android:id="@+id/stadiumsFragment"
+        android:icon="@drawable/ic_stadium"
+        android:title="@string/bottom_stadiums"/>
+</menu>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/games_nav_graph">
+
+    <include app:graph="@navigation/games_nav_graph" />
+
+    <fragment
+        android:id="@+id/myTeamFragment"
+        android:name="com.example.derby.MyTeamFragment"
+        android:label="fragment_my_team"
+        tools:layout="@layout/fragment_my_team" />
+    <fragment
+        android:id="@+id/messagesFragment"
+        android:name="com.example.derby.MessagesFragment"
+        android:label="fragment_messages"
+        tools:layout="@layout/fragment_messages" />
+    <fragment
+        android:id="@+id/notificationFragment"
+        android:name="com.example.derby.NotificationFragment"
+        android:label="fragment_notification"
+        tools:layout="@layout/fragment_notification" />
+
+    <fragment
+        android:id="@+id/stadiumsFragment"
+        android:name="com.example.derby.StadiumsFragment"
+        android:label="fragment_stadiums"
+        tools:layout="@layout/fragment_stadiums" />
+
+</navigation>

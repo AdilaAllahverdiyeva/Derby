@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextAppearance.AppCompat.Title.DarkBlue">
+        <item name="android:textColor">@color/derby_text_primary_blue</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.AppCompat.Title.Primary">
+        <item name="android:textColor">@color/derby_text_primary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+
+    </style>
+    <style name="TextAppearance.AppCompat.Title.White">
+        <item name="android:textColor">@color/derby_white</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:fontFamily">@font/roboto_light</item>
+    </style>
+
+    <style name="TextAppearance.AppCompat.Headline.White">
+        <item name="android:textColor">@color/derby_white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.AppCompat.Headline.Gray">
+        <item name="android:textColor">@color/derby_text_title</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+
+    <style name="TextAppearance.AppCompat.Hint.Gray.Secondary">
+        <item name="android:textColor">@color/derby_text_secondary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+
+    <style name="TextAppearance.AppCompat.Subtitle.White" parent="TextAppearance.AppCompat.Body1">
+
+        <item name="android:textColor">@color/derby_white</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+    <style name="TextAppearance.AppCompat.Subtitle.DarkBlue" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textColor">@color/derby_text_primary_blue</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+    <style name="TextAppearance.AppCompat.Hint">
+        <item name="android:textColor">@color/derby_text_secondary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+    <style name="TextAppearance.AppCompat.Hint.Gray">
+        <item name="android:textColor">@color/derby_text_body</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+    <style name="ShapeAppearance.M3.Comp.Badge.Shape.CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
